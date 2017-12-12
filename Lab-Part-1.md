@@ -13,6 +13,11 @@ The following software is required to start development:
 * to verify, that your system has all required tools installed, try to run the
   _Quickstart Guide_ as shown in the [README](https://github.com/inetrg/vslab-riot/blob/master/README.md)
 
+_Note_: you can use the IoT hardware kit provided for the VS Lab4 exercise, if
+your PC or workstation doesn't full fill the requirements, see
+[part two](https://github.com/inetrg/vslab-riot/wiki/Lab-Part-2) for further
+instructions.
+
 ## Implementation
 
 The [source code](https://github.com/inetrg/vslab-riot) provides the basic
