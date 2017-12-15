@@ -18,6 +18,8 @@ your PC or workstation doesn't full fill the requirements, see
 [part two](https://github.com/inetrg/vslab-riot/wiki/Lab-Part-2) for further
 instructions.
 
+_Note_: the lab workstations do not have a recent compiler suitable for RIOT, please use Docker as described [here](https://github.com/inetrg/vslab-riot/wiki/Using-Docker-Container):
+
 ## Implementation
 
 The [source code](https://github.com/inetrg/vslab-riot) provides the basic
