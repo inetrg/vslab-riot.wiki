@@ -16,8 +16,6 @@ The following software is required to start development:
 _Note_: the VS lab workstations do not have a recent compiler suitable for RIOT, please use Docker as described [here](https://github.com/inetrg/vslab-riot/wiki/Using-Docker-Container) or use the IoT hardware kit provided for the VS Lab4 exercise, see [part two](https://github.com/inetrg/vslab-riot/wiki/Lab-Part-2) for further
 instructions.
 
-_Note_: 
-
 ## Implementation
 
 The [source code](https://github.com/inetrg/vslab-riot) provides the basic
