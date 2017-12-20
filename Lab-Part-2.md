@@ -79,7 +79,7 @@ sudo systemctl stop lowpan
 sudo /usr/local/sbin/create_monitor 26
 exit
 # now on local computer again
-ssh vs@<ip-of-raspi> 'sudo dumpcap -P -i monitor0 -w -' | wireshark -k -i -
+ssh vs@<ip-of-raspi> 'dumpcap -P -i monitor0 -w -' | wireshark -k -i -
 ```
 _Note_ the changed interface name (`monitor0` now) in the last call. If you
 see lots of _BAD FCS_ packets in Wireshark, goto Preferences->Protocols->IEEE802.15.4
