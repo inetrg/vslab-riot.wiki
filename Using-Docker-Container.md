@@ -17,7 +17,7 @@ USER=$(id -un) ./RIOT/dist/tools/tapsetup/tapsetup -c 5
 
 * use `screen` inside container to have multiple shell session with one RIOT instance each, by running
 ```sh
-screen
+screen -s bash
 PORT=tap0 make -C src/ all term
 ```
 * press `ctrl`+`a`+`c` to create a new screen session, and again:
