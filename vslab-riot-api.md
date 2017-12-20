@@ -26,8 +26,8 @@ int cmp = ipv6_addr_cmp(&node_ip, &other_ip);
 * send a broadcast with the nodes ID: `int broadcast_id(const ipv6_addr_t *ip)`.
   Example (assuming `node_ip` is set as above):
 ```C
-if (broadcast_id(&node_ip) == 0) {
-    printf("Success\n");
+if (broadcast_id(&node_ip) < 0) {
+    printf("%s: failed\n", __func__);
 }
 ```
 
@@ -35,8 +35,8 @@ if (broadcast_id(&node_ip) == 0) {
   Example:
 ```C
 int16_t mean = get_exponential_mean(); // <- this function is not part of the API
-if (broadcast_sensor(mean) == 0) {
-    printf("Success\n");
+if (broadcast_sensor(mean) < 0) {
+    printf("%s: failed\n", __func__);
 }
 ```
 
