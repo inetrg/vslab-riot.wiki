@@ -25,3 +25,18 @@ PORT=tap0 make -C src/ all term
 PORT=tap1 make -C src/ all term
 ```
 * create more screen sessions as needed, switch between screens with `ctrl`+`a`+ <num of screen>, e.g. `0` - `4`.
+
+## Hints
+
+* In case of any problems, please ensure that only **one** instance of the `vslab-riot` docker containers is running. Check which containers are running with:
+```sh
+sudo docker ps
+```
+
+* if any `vslab-riot` container is listed stop and delete it by using its ID (hash):
+```sh
+sudo docker stop <ID hash>
+sudo docker rm <ID hash>
+```
+
+* afterwards re-execute the `docker run ...` command as shown above.
