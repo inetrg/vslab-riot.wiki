@@ -1,13 +1,13 @@
-## Build and use Docker container
+## Use Docker container
 
-* build RIOT Docker container
+* change to vslab-riot directory
 ```sh
-sudo docker build -t vslab-riot .
+cd </path/to/vslab-riot>
 ```
 
-* access container
+* run container
 ```sh
-sudo docker run -it -u $(id -u) --cap-add NET_ADMIN --privileged -v $(pwd):/data/riotbuild vslab-riot
+sudo docker run -it -u $(id -u) --cap-add NET_ADMIN --privileged -v $(pwd):/data/riotbuild smlng/riotbuild-vslab
 ```
 
 * inside container, create 5 TAP devices:
@@ -28,12 +28,12 @@ PORT=tap1 make -C src/ all term
 
 ## Hints
 
-* In case of any problems, please ensure that only **one** instance of the `vslab-riot` docker containers is running. Check which containers are running with:
+* In case of any problems, please ensure that only **one** instance of the `riotbuild-vslab` docker containers is running. Check which containers are running with:
 ```sh
 sudo docker ps
 ```
 
-* if any `vslab-riot` container is listed stop and delete it by using its ID (hash):
+* if any `riotbuild-vslab` container is listed stop and delete it by using its ID (hash):
 ```sh
 sudo docker stop <ID hash>
 sudo docker rm <ID hash>
