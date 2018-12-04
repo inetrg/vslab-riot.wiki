@@ -7,7 +7,7 @@ cd </path/to/vslab-riot>
 
 * run container
 ```sh
-sudo docker run -it -u $(id -u) --cap-add NET_ADMIN --privileged -v $(pwd):/data/riotbuild smlng/riotbuild-vslab
+sudo docker run -it -u $(id -u) --rm --cap-add NET_ADMIN --privileged -v $(pwd):/data/riotbuild smlng/riotbuild-vslab
 ```
 
 * inside container, create 5 TAP devices:
