@@ -36,7 +36,7 @@ if the terminal connection fails:
 
 First, connect Raspberry Pi and PC with network cable, use USB LAN adapter if
 needed. Afterwards, proceed as follows:
-* Identify network interface and note its name, e.g. `enp0s...` with:
+* Identify network interface and note its name, e.g. `eth3` with:
 ```sh
 ip link show
 ```
@@ -76,7 +76,7 @@ capture as follows (replace `<ip-of-raspi>` accordingly):
 ssh vs@<ip-of-raspi>
 # now on the RasPi
 sudo systemctl stop lowpan
-sudo /usr/local/sbin/create_monitor 26
+sudo systemctl start lowpan_monitor
 exit
 # now on local computer again
 ssh vs@<ip-of-raspi> 'dumpcap -P -i monitor0 -w -' | wireshark -k -i -
