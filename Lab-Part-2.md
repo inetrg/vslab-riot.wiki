@@ -43,7 +43,8 @@ ip link show
 * Setup IP address on that interface, replace `<IP address>`  and `<interface>`.
   The IP address must have the same prefix as the Raspberry Pi (printed on case).
   The IP prefix is `fd16:abcd:ef<XY>:2::/64`, replace `<XY>` with the number of
-  your IoT kit.
+  your IoT kit. Extend the prefix to a valid IPv6 address which must be different
+  from the RaspberryPis address, e.g. `fd16:abcd:ef<XY>:2::2/64`:
 ```sh
 sudo ip addr add <IP address> dev <interface>
 ```
