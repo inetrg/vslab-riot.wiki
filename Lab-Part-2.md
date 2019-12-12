@@ -15,16 +15,16 @@ the PhyTec PhyWave (RIOT board name `pba-d-01-kw2x`), also see the
 
 * Compile the application on this board (or replace `BOARD=<name>`) as follows:
 ```sh
-BOARD=pba-d-01-kw2x make clean all
+BUILD_IN_DOCKER=1 BOARD=pba-d-01-kw2x make clean all
 ```
 * flash application onto the board:
 ```sh
-BOARD=pba-d-01-kw2x make flash
+BUILD_IN_DOCKER=1 BOARD=pba-d-01-kw2x make flash
 ```
 * to get access to any (debug) output printed by the RIOT application, start a
   terminal connection over USB, by executing:
 ```sh
-BOARD=pba-d-01-kw2x make term
+BUILD_IN_DOCKER=1 BOARD=pba-d-01-kw2x make term
 ```
 
 if the terminal connection fails:
@@ -32,6 +32,7 @@ if the terminal connection fails:
 * explicitly set which terminal to use, look for `/dev/tty.usb<something>` or
     similar, then run `PORT=/dev/tty.usb<something> BOARD=pba-d-01-kw2x make term`.
 
+<!--
 ## Connect PC with Raspberry Pi
 
 First, connect Raspberry Pi and PC with network cable, use USB LAN adapter if
@@ -85,3 +86,4 @@ ssh vs@<ip-of-raspi> 'dumpcap -P -i monitor0 -w -' | wireshark -k -i -
 _Note_ the changed interface name (`monitor0` now) in the last call. If you
 see lots of _BAD FCS_ packets in Wireshark, goto Preferences->Protocols->IEEE802.15.4
 and disable _Dissect only good FCS_.
+-->
