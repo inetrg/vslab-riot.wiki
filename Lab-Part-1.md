@@ -75,7 +75,7 @@ To build the application and run it as process on a computer, run the following:
 
 To run the RIOT application multiple times, setup a TAP bridge with a number of
 TAP devices. RIOT provides a helper script named `tapsetup`. _Note_: this only
-runs on Linux and macOS, and most other Unix based OS - Windows isn't supported.
+runs on Linux and most other Unix based OS - Windows and macOS aren't supported.
 
 * Create a bridge with 5 TAP devices (`tap0` - `tap4`):
 ```sh
